@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>陈旭 - 构建者 · 分享者</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <button class="menu-toggle" id="menuToggle" aria-label="打开菜单">
+    <span></span><span></span><span></span>
+  </button>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="profile">
+      <div class="avatar" aria-hidden="true">陈</div>
+      <h1 class="name">陈旭</h1>
+      <p class="tagline">构建者 · 分享者 · 电子信息与硬件爱好者</p>
+      <div class="social">
+        <a href="mailto:22080512@hdu.edu.cn" aria-label="邮箱" title="邮箱">✉</a>
+        <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub">⌘</a>
+        <a href="#" aria-label="更多链接">⊕</a>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#about" class="nav-link">🏠 主页</a>
+      <a href="#projects" class="nav-link">📁 个人项目</a>
+      <a href="#share" class="nav-link">▶️ 分享与总结</a>
+      <a href="#contact" class="nav-link">📝 欢迎留言</a>
+    </nav>
+  </aside>
+
+  <main class="content">
+    <section id="about" class="section about">
+      <h2 class="section-title">关于我</h2>
+      <ul class="about-list">
+        <li><strong>教育：</strong>杭州电子科技大学卓越学院 · 电子信息工程（本科），加权 GPA 4.34/5，全系前 16%。主修深度学习与硬件实训、通信原理、数字电路、机器视觉等。</li>
+        <li><strong>身份：</strong>中共党员，籍贯河北廊坊。热爱动手实现与知识分享。</li>
+        <li><strong>构建能力：</strong>擅长硬件系统设计、FPGA/Verilog 开发、VGA/LCD 驱动、图像处理与建模；熟练 Quartus II、ModelSim、MATLAB。</li>
+        <li><strong>分享：</strong>乐于总结竞赛与项目经验，在技术博客与团队内分享实现思路与踩坑记录。</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section">
+      <h2 class="section-title">我的项目（构建者）</h2>
+      <div class="card-grid">
+        <article class="project-card">
+          <span class="card-icon" aria-hidden="true">🚗</span>
+          <h3>智能车竞赛 · 越野信标组</h3>
+          <p>负责硬件系统设计：电源管理、声源定位模块、信标识别。</p>
+          <span class="card-badge">省二等奖 · 2024</span>
+        </article>
+        <article class="project-card">
+          <span class="card-icon" aria-hidden="true">🖥</span>
+          <h3>FPGA 图像处理与显示系统</h3>
+          <p>独立完成 VGA/LCD 驱动、ROM 图像存储、RGB→YCbCr，Verilog 时序与状态机。</p>
+          <span class="card-badge">Altera EP4CE10 · 独立完成</span>
+        </article>
+        <article class="project-card">
+          <span class="card-icon" aria-hidden="true">📐</span>
+          <h3>MathorCup 数学建模</h3>
+          <p>主导航空飞行安全分析模型建立，参与算法实现与论文撰写。</p>
+          <span class="card-badge">三等奖 · 2023</span>
+        </article>
+        <article class="project-card">
+          <span class="card-icon" aria-hidden="true">🔬</span>
+          <h3>大创 · 忆阻器模数混合系统</h3>
+          <p>承担模型仿真与文档撰写，负责忆阻器电路仿真及混沌信号机理分析。</p>
+          <span class="card-badge">校级立项 · 2023</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="share" class="section">
+      <h2 class="section-title">分享与总结（分享者）</h2>
+      <div class="share-grid">
+        <a href="#" class="share-card">
+          <div class="share-thumb">智能车硬件设计要点</div>
+          <h4>竞赛硬件系统设计小结</h4>
+          <p>电源、声源定位与信标识别实现思路</p>
+        </a>
+        <a href="#" class="share-card">
+          <div class="share-thumb">FPGA 与 Verilog</div>
+          <h4>FPGA 图像处理从零到显示</h4>
+          <p>驱动、存储与色彩空间转换</p>
+        </a>
+        <a href="#" class="share-card">
+          <div class="share-thumb">建模与论文</div>
+          <h4>数学建模竞赛经验分享</h4>
+          <p>建模思路与团队协作</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2 class="section-title">欢迎留言</h2>
+      <div class="contact-info">
+        <p>📱 <a href="tel:18942667272">189-4266-7272</a></p>
+        <p>✉️ <a href="mailto:22080512@hdu.edu.cn">22080512@hdu.edu.cn</a></p>
+        <p>欢迎交流技术、竞赛与项目合作。</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
